@@ -2,7 +2,7 @@
 
 > **Executive Summary:** End-to-end credit risk and pipeline audit of **403,644 SBA 7(a) FOIA loan records** under **2026 SOP 50 10 8.1** and **SOP 50 57 4** rules. While overall credit loss remains within policy (**1.72% ECOR-36**, **26.8 bps NRDLR**), post-approval cancellations (**13.85% PFR**) breach the **8.0%** ceiling—representing **\$731K–\$1.17M/year** in avoidable underwriting waste (on 5,000 approvals/year at \$2,500–\$4,000/file).
 
-🔗 **[View Executive Deck (PDF)](docs/sba_7a_executive_deck.pdf)** · **[Open Power BI File (.pbix)](dashboard/sba_7a_dashboard.pbix)** · **[Live Dashboard](YOUR_LIVE_POWERBI_OR_PORTFOLIO_URL)**
+🔗 **[View Executive Deck (PDF)](docs/sba_7a_executive_deck.pdf)** · **[Open Power BI File (.pbix)](dashboard/SBA_Credit_Analysis.pbix)** · **[Live Dashboard](YOUR_LIVE_POWERBI_OR_PORTFOLIO_URL)**
 
 ---
 
